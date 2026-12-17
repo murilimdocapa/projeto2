@@ -1,0 +1,2305 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clebson Carvalho | Corretor de Imóveis — CRECI BA 22562</title>
+  <meta name="description" content="Atendimento personalizado e oportunidades imobiliárias na Bahia. Encontre o imóvel ideal para viver sua próxima história com Clebson Carvalho, CRECI BA 22562." />
+  <meta name="keywords" content="Clebson Carvalho, corretor de imóveis Bahia, CRECI BA 22562, imóveis Salvador, casas, apartamentos, terrenos, imóveis de luxo" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clebson Carvalho | Corretor de Imóveis — CRECI BA 22562" />
+  <meta property="og:description" content="Atendimento personalizado e oportunidades imobiliárias na Bahia. Cuide bem do seu corpo, ele é a sua primeira casa." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Google Fonts: Playfair Display (Editorial) + Plus Jakarta Sans (UI Moderna) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#06101F',
+              900: '#0A192F',
+              800: '#112240',
+              700: '#1D3557',
+            },
+            accent: {
+              red: '#B91C1C',
+              redHover: '#991B1B',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Estilos editoriais complementares e animações suaves */
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: #0A192F;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Reveal animation ao rolar a página */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso sutil no botão flutuante de WhatsApp */
+    @keyframes subtlePulse {
+      0%, 100% { box-shadow: 0 10px 25px -5px rgba(10, 25, 47, 0.35), 0 0 0 0 rgba(185, 28, 28, 0.45); }
+      50% { box-shadow: 0 10px 25px -5px rgba(10, 25, 47, 0.45), 0 0 0 8px rgba(185, 28, 28, 0); }
+    }
+
+    .whatsapp-float {
+      animation: subtlePulse 3.2s infinite;
+    }
+
+    /* Transição de imagem nos cards */
+    .property-card:hover .property-img {
+      transform: scale(1.06);
+    }
+
+    /* Barra de rolagem discreta */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8FAFC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden selection:bg-navy-900 selection:text-white">
+
+  <!-- =========================================================
+       CABEÇALHO (HEADER FIXO)
+       ========================================================= -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-900/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo Tipográfica -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <span class="w-1 h-9 bg-accent-red rounded-full transition-transform duration-300 group-hover:scale-y-110"></span>
+          <div class="flex flex-col leading-tight">
+            <span class="font-editorial text-lg sm:text-xl font-semibold tracking-wide text-white">CLEBSON CARVALHO</span>
+            <span class="text-[11px] sm:text-xs tracking-[0.14em] uppercase text-slate-300">Corretor de Imóveis &bull; CRECI BA 22562</span>
+          </div>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Navegação principal">
+          <a href="#inicio" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Início</a>
+          <a href="#imoveis" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Imóveis</a>
+          <a href="#sobre" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Sobre</a>
+          <a href="#diferenciais" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Diferenciais</a>
+          <a href="#depoimentos" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Depoimentos</a>
+          <a href="#contato" class="text-sm font-medium text-slate-200 hover:text-white transition-colors">Contato</a>
+          <button
+            type="button"
+            data-open-broker-panel
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-white/20 text-slate-200 hover:text-white hover:bg-white/10 text-xs font-semibold tracking-wide uppercase transition-all"
+          >
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            Área do Corretor
+          </button>
+          <a
+            href="#"
+            data-whatsapp-link
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-navy-900 hover:bg-slate-100 text-sm font-semibold transition-all shadow-sm"
+          >
+            <svg class="w-4 h-4 text-accent-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            WhatsApp
+          </a>
+        </nav>
+
+        <!-- Botão Menu Mobile -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden p-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition-colors"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+        >
+          <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Deslizante -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-white/10">
+      <div class="px-4 py-5 space-y-2">
+        <a href="#inicio" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Início</a>
+        <a href="#imoveis" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Imóveis</a>
+        <a href="#sobre" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Sobre</a>
+        <a href="#diferenciais" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Diferenciais</a>
+        <a href="#depoimentos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Depoimentos</a>
+        <a href="#contato" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10">Contato</a>
+        <button
+          type="button"
+          data-open-broker-panel
+          class="mobile-nav-link w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/10 text-left"
+        >
+          <svg class="w-4 h-4 text-accent-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          Área do Corretor
+        </button>
+        <div class="pt-3 border-t border-white/10">
+          <a
+            href="#"
+            data-whatsapp-link
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-accent-red hover:bg-accent-redHover text-white font-semibold transition-colors"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (PÁGINA INICIAL)
+         ========================================================= -->
+    <section id="inicio" class="relative bg-navy-900 pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
+      <!-- Textura geométrica sutil -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#FFFFFF 1px, transparent 1px); background-size: 32px 32px;"></div>
+      <div class="absolute -top-32 -right-32 w-96 h-96 bg-navy-700/40 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Coluna de Texto -->
+          <div class="lg:col-span-7 text-center lg:text-left reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 mb-6">
+              <span class="w-2 h-2 rounded-full bg-accent-red"></span>
+              <span class="text-xs font-semibold tracking-[0.16em] uppercase text-slate-200">CRECI BA 22562 &bull; Bahia</span>
+            </div>
+
+            <h1 class="font-editorial text-3xl sm:text-5xl lg:text-[3.4rem] font-semibold text-white leading-[1.15] tracking-tight">
+              Encontre o imóvel ideal para viver sua próxima história.
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+              Atendimento personalizado e oportunidades imobiliárias na Bahia.
+            </p>
+
+            <!-- Frase institucional -->
+            <div class="mt-6 inline-flex items-center gap-3 border-l-2 border-accent-red pl-4 py-1 text-left">
+              <p class="font-editorial italic text-slate-200 text-sm sm:text-base">
+                “Cuide bem do seu corpo, ele é a sua primeira casa.”
+              </p>
+            </div>
+
+            <!-- Botões CTA -->
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a
+                href="#imoveis"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-white text-navy-900 hover:bg-slate-100 font-semibold text-sm sm:text-base transition-all shadow-lg"
+              >
+                Conheça os imóveis
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+
+              <a
+                href="#"
+                data-whatsapp-link
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-accent-red hover:bg-accent-redHover text-white font-semibold text-sm sm:text-base transition-all shadow-lg"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                Fale diretamente comigo
+              </a>
+            </div>
+          </div>
+
+          <!-- Coluna de Fotografia do Corretor -->
+          <div class="lg:col-span-5 reveal">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <!-- Moldura arquitetônica sutil -->
+              <div class="absolute -bottom-4 -right-4 w-full h-full rounded-2xl border border-accent-red/70 pointer-events-none"></div>
+              <div class="relative rounded-2xl overflow-hidden bg-navy-800 shadow-2xl border border-white/10">
+                <img
+                  data-broker-photo
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85"
+                  alt="Clebson Carvalho — Corretor de Imóveis na Bahia"
+                  class="w-full h-[440px] sm:h-[520px] object-cover object-top"
+                  onerror="this.src='https://placehold.co/720x900/112240/FFFFFF?text=Clebson+Carvalho'"
+                />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/95 via-navy-950/60 to-transparent p-6">
+                  <p class="font-editorial text-xl font-semibold text-white">Clebson Carvalho</p>
+                  <p class="text-xs tracking-[0.14em] uppercase text-slate-300 mt-1">Corretor de Imóveis &bull; CRECI BA 22562</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CATÁLOGO DE IMÓVEIS
+         ========================================================= -->
+    <section id="imoveis" class="py-20 lg:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Cabeçalho da Seção -->
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <div class="inline-flex items-center gap-2 mb-3">
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+            <span class="text-xs font-bold tracking-[0.18em] uppercase text-navy-800">Catálogo Selecionado</span>
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy-900">
+            Imóveis em Destaque na Bahia
+          </h2>
+          <p class="mt-4 text-slate-600 text-base leading-relaxed">
+            Explore opções por finalidade ou perfil de imóvel e fale diretamente comigo para agendar uma visita ou tirar dúvidas.
+          </p>
+        </div>
+
+        <!-- Aviso Obrigatório de Imóveis Demonstrativos -->
+        <div class="mt-8 max-w-4xl mx-auto rounded-xl bg-white border border-slate-200 border-l-4 border-l-accent-red px-5 py-4 shadow-sm reveal">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-accent-red flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              <strong class="text-navy-900">Aviso:</strong> Os imóveis abaixo são exemplos demonstrativos para apresentação do layout e não representam propriedades reais anunciadas pelo corretor.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filtros Interativos -->
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 reveal" id="property-filters" role="tablist" aria-label="Filtrar imóveis">
+          <button type="button" data-filter="Todos" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-navy-900 text-white shadow-sm">Todos</button>
+          <button type="button" data-filter="Comprar" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Comprar</button>
+          <button type="button" data-filter="Alugar" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Alugar</button>
+          <button type="button" data-filter="Casas" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Casas</button>
+          <button type="button" data-filter="Apartamentos" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Apartamentos</button>
+          <button type="button" data-filter="Terrenos" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Terrenos</button>
+          <button type="button" data-filter="Imóveis de luxo" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-navy-900 hover:text-navy-900">Imóveis de luxo</button>
+        </div>
+
+        <!-- Grid de Imóveis (Renderizado via JS) -->
+        <div id="properties-grid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SOBRE O CORRETOR
+         ========================================================= -->
+    <section id="sobre" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Fotografia -->
+          <div class="lg:col-span-5 reveal">
+            <div class="relative max-w-md mx-auto lg:max-w-none">
+              <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-accent-red rounded-tl-xl pointer-events-none"></div>
+              <div class="relative rounded-2xl overflow-hidden shadow-xl bg-slate-100">
+                <img
+                  data-broker-photo
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85"
+                  alt="Clebson Carvalho — Corretor de Imóveis"
+                  class="w-full h-[460px] object-cover object-top"
+                  onerror="this.src='https://placehold.co/720x860/0A192F/FFFFFF?text=Clebson+Carvalho'"
+                />
+              </div>
+              <div class="mt-4 flex items-center justify-between px-4 py-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-sm font-semibold text-navy-900">Clebson Carvalho</span>
+                <span class="text-xs font-bold tracking-wider uppercase text-accent-red">CRECI BA 22562</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto Institucional -->
+          <div class="lg:col-span-7 reveal">
+            <div class="inline-flex items-center gap-2 mb-3">
+              <span class="w-8 h-[2px] bg-accent-red"></span>
+              <span class="text-xs font-bold tracking-[0.18em] uppercase text-navy-800">Sobre o Corretor</span>
+            </div>
+
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy-900 leading-tight">
+              Mais do que encontrar imóveis, ajudar você a encontrar seu lugar.
+            </h2>
+
+            <div class="mt-6 space-y-4 text-slate-600 text-base leading-relaxed">
+              <p>
+                A escolha de um imóvel representa um dos passos mais importantes na vida de uma pessoa ou família. Por isso, o trabalho de <strong class="text-navy-900">Clebson Carvalho</strong> (<strong class="text-navy-900">CRECI BA 22562</strong>) é guiado por um atendimento verdadeiramente personalizado, próximo e respeitoso às suas prioridades.
+              </p>
+              <p>
+                Cada conversa começa com escuta atenta para entender o que você realmente busca — seja o lar ideal para morar, um espaço para investir ou o momento certo para vender sua propriedade na Bahia.
+              </p>
+              <p>
+                Com compromisso firme com a transparência e a confiança em cada etapa, você conta com orientação clara desde a primeira visita até a conclusão da negociação.
+              </p>
+            </div>
+
+            <!-- Destaque da Frase Institucional -->
+            <blockquote class="mt-8 p-6 rounded-2xl bg-navy-900 text-white border-l-4 border-accent-red shadow-lg">
+              <p class="font-editorial italic text-xl sm:text-2xl leading-snug">
+                “Cuide bem do seu corpo, ele é a sua primeira casa.”
+              </p>
+              <footer class="mt-3 text-xs tracking-[0.16em] uppercase text-slate-300">
+                Clebson Carvalho &bull; Corretor de Imóveis
+              </footer>
+            </blockquote>
+
+            <div class="mt-8">
+              <a
+                href="#"
+                data-whatsapp-link
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition-all shadow-md"
+              >
+                Conversar com Clebson Carvalho
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         POR QUE ESCOLHER MEU ATENDIMENTO?
+         ========================================================= -->
+    <section id="diferenciais" class="py-20 lg:py-28 bg-navy-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <div class="inline-flex items-center gap-2 mb-3">
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+            <span class="text-xs font-bold tracking-[0.18em] uppercase text-slate-300">Diferenciais</span>
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white">
+            Por que escolher meu atendimento?
+          </h2>
+          <p class="mt-4 text-slate-300 text-base leading-relaxed">
+            Um acompanhamento pensado para oferecer segurança, clareza e tranquilidade em cada decisão imobiliária.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div class="p-7 rounded-2xl bg-navy-800 border border-white/10 hover:border-accent-red/60 transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white mb-3">Atendimento personalizado.</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Escuta atenta para compreender seu perfil, seus objetivos e apresentar opções realmente compatíveis com o que você procura.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-7 rounded-2xl bg-navy-800 border border-white/10 hover:border-accent-red/60 transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white mb-3">Transparência em cada negociação.</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Informações claras e objetivas sobre cada imóvel, condições e documentação, para que você decida com total segurança.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-7 rounded-2xl bg-navy-800 border border-white/10 hover:border-accent-red/60 transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white mb-3">Seleção de oportunidades imobiliárias.</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Curadoria criteriosa de casas, apartamentos, terrenos e imóveis diferenciados em regiões estratégicas da Bahia.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="p-7 rounded-2xl bg-navy-800 border border-white/10 hover:border-accent-red/60 transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white mb-3">Acompanhamento durante o processo de compra ou venda.</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Suporte próximo desde a pesquisa e visitação até a conclusão da negociação, garantindo tranquilidade em cada passo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         AVALIAÇÕES DE CLIENTES (ESPAÇO RESERVADO)
+         ========================================================= -->
+    <section id="depoimentos" class="py-20 lg:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <div class="inline-flex items-center gap-2 mb-3">
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+            <span class="text-xs font-bold tracking-[0.18em] uppercase text-navy-800">Depoimentos</span>
+            <span class="w-8 h-[2px] bg-accent-red"></span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy-900">
+            Avaliações de Clientes
+          </h2>
+          <p class="mt-4 text-slate-600 text-base">
+            Esta seção está estruturada para receber avaliações e relatos reais de clientes atendidos por Clebson Carvalho.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Espaço Demonstrativo 1 -->
+          <div class="p-8 rounded-2xl bg-white border border-dashed border-slate-300 shadow-sm flex flex-col justify-between reveal">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold tracking-wider uppercase mb-5">
+                Conteúdo demonstrativo
+              </span>
+              <p class="font-editorial italic text-slate-500 text-base leading-relaxed">
+                “Conteúdo demonstrativo — Espaço reservado para depoimento real de cliente.”
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-slate-700">Nome do Cliente</p>
+                <p class="text-xs text-slate-400">Espaço reservado</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Espaço Demonstrativo 2 -->
+          <div class="p-8 rounded-2xl bg-white border border-dashed border-slate-300 shadow-sm flex flex-col justify-between reveal">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold tracking-wider uppercase mb-5">
+                Conteúdo demonstrativo
+              </span>
+              <p class="font-editorial italic text-slate-500 text-base leading-relaxed">
+                “Conteúdo demonstrativo — Espaço reservado para depoimento real de cliente.”
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-slate-700">Nome do Cliente</p>
+                <p class="text-xs text-slate-400">Espaço reservado</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Espaço Demonstrativo 3 -->
+          <div class="p-8 rounded-2xl bg-white border border-dashed border-slate-300 shadow-sm flex flex-col justify-between reveal">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold tracking-wider uppercase mb-5">
+                Conteúdo demonstrativo
+              </span>
+              <p class="font-editorial italic text-slate-500 text-base leading-relaxed">
+                “Conteúdo demonstrativo — Espaço reservado para depoimento real de cliente.”
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-slate-700">Nome do Cliente</p>
+                <p class="text-xs text-slate-400">Espaço reservado</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTATO E WHATSAPP
+         ========================================================= -->
+    <section id="contato" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <!-- Coluna Esquerda: Informações Diretas -->
+          <div class="lg:col-span-5 reveal">
+            <div class="inline-flex items-center gap-2 mb-3">
+              <span class="w-8 h-[2px] bg-accent-red"></span>
+              <span class="text-xs font-bold tracking-[0.18em] uppercase text-navy-800">Contato Direto</span>
+            </div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy-900 leading-tight">
+              Vamos encontrar o seu próximo imóvel.
+            </h2>
+            <p class="mt-4 text-slate-600 text-base leading-relaxed">
+              Entre em contato diretamente pelo WhatsApp ou preencha o formulário ao lado para enviar as características do imóvel que você procura.
+            </p>
+
+            <div class="mt-8 space-y-5">
+              <!-- Card WhatsApp -->
+              <a
+                href="#"
+                data-whatsapp-link
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition-all group"
+              >
+                <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center flex-shrink-0 group-hover:bg-accent-red transition-colors">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">WhatsApp Direto</p>
+                  <p id="whatsapp-display-text" class="text-base font-semibold text-navy-900 mt-0.5">(XX) XXXXX-XXXX (configurável)</p>
+                </div>
+              </a>
+
+              <!-- Card CRECI -->
+              <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                    <line x1="7" y1="9" x2="17" y2="9"></line>
+                    <line x1="7" y1="13" x2="13" y2="13"></line>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Registro Profissional</p>
+                  <p class="text-base font-semibold text-navy-900 mt-0.5">CRECI BA 22562 &bull; Bahia</p>
+                </div>
+              </div>
+
+              <!-- Card Instagram -->
+              <a
+                href="#"
+                data-instagram-link
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition-all group"
+              >
+                <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center flex-shrink-0 group-hover:bg-accent-red transition-colors">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Instagram</p>
+                  <p id="instagram-handle-text" class="text-base font-semibold text-navy-900 mt-0.5">@seu.instagram</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Formulário de Contato -->
+          <div class="lg:col-span-7 reveal">
+            <div class="p-6 sm:p-10 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+              <h3 class="font-editorial text-2xl font-semibold text-navy-900 mb-2">
+                Envie sua mensagem
+              </h3>
+              <p class="text-sm text-slate-600 mb-6">
+                Ao enviar, você será redirecionado para o WhatsApp com sua mensagem pronta.
+              </p>
+
+              <!-- Caixa de aviso inline (sem alert) -->
+              <div id="form-feedback" class="hidden mb-5 px-4 py-3 rounded-xl text-sm font-medium border"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-navy-900 mb-1.5">Nome completo *</label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Digite seu nome"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label for="contact-phone" class="block text-sm font-semibold text-navy-900 mb-1.5">Telefone / WhatsApp *</label>
+                    <input
+                      id="contact-phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      placeholder="(XX) XXXXX-XXXX"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-type" class="block text-sm font-semibold text-navy-900 mb-1.5">Tipo de imóvel desejado *</label>
+                  <select
+                    id="contact-type"
+                    name="type"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-all"
+                  >
+                    <option value="">Selecione uma opção</option>
+                    <option value="Casa">Casa</option>
+                    <option value="Apartamento">Apartamento</option>
+                    <option value="Terreno">Terreno</option>
+                    <option value="Imóvel de luxo">Imóvel de luxo</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-navy-900 mb-1.5">Mensagem *</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Conte um pouco sobre a região, faixa de investimento ou objetivo..."
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-all resize-none"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-accent-red hover:bg-accent-redHover text-white font-semibold text-base transition-all shadow-md"
+                >
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  Enviar pelo WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPÉ
+       ========================================================= -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+        <!-- Marca -->
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3">
+            <span class="w-1 h-9 bg-accent-red rounded-full"></span>
+            <div>
+              <p class="font-editorial text-xl font-semibold text-white">CLEBSON CARVALHO</p>
+              <p class="text-xs tracking-[0.14em] uppercase text-slate-400">Corretor de Imóveis &bull; CRECI BA 22562</p>
+            </div>
+          </div>
+          <p class="mt-5 font-editorial italic text-slate-300 text-sm">
+            “Cuide bem do seu corpo, ele é a sua primeira casa.”
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold tracking-[0.16em] uppercase text-white mb-4">Navegação</h4>
+          <ul class="grid grid-cols-2 gap-2.5 text-sm">
+            <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+            <li><a href="#imoveis" class="hover:text-white transition-colors">Imóveis</a></li>
+            <li><a href="#sobre" class="hover:text-white transition-colors">Sobre</a></li>
+            <li><a href="#diferenciais" class="hover:text-white transition-colors">Diferenciais</a></li>
+            <li><a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a></li>
+            <li><a href="#contato" class="hover:text-white transition-colors">Contato</a></li>
+            <li class="col-span-2 pt-1">
+              <button
+                type="button"
+                data-open-broker-panel
+                class="inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors underline underline-offset-4"
+              >
+                <svg class="w-3.5 h-3.5 text-accent-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Área do Corretor (Gerenciar imóveis)
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Canais -->
+        <div class="md:col-span-3">
+          <h4 class="text-xs font-bold tracking-[0.16em] uppercase text-white mb-4">Atendimento</h4>
+          <div class="space-y-3 text-sm">
+            <a href="#" data-whatsapp-link target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-white transition-colors">
+              <svg class="w-4 h-4 text-accent-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              WhatsApp configurável
+            </a>
+            <a href="#" data-instagram-link target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-white transition-colors">
+              <svg class="w-4 h-4 text-accent-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span id="footer-instagram-handle">@seu.instagram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Clebson Carvalho. Todos os direitos reservados.</p>
+        <p>Corretor de Imóveis &bull; CRECI BA 22562 &bull; Bahia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÃO FLUTUANTE DE WHATSAPP
+       ========================================================= -->
+  <a
+    href="#"
+    data-whatsapp-link
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com Clebson Carvalho no WhatsApp"
+    class="whatsapp-float fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-navy-900 hover:bg-accent-red text-white border border-white/20 transition-colors duration-300"
+  >
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm font-semibold pr-1">WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       MODAL DE DETALHES DO IMÓVEL (GALERIA INTERATIVA)
+       ========================================================= -->
+  <div
+    id="property-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-navy-950/80 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-2xl bg-white shadow-2xl border border-slate-200">
+      <!-- Botão Fechar -->
+      <button
+        id="modal-close-btn"
+        type="button"
+        aria-label="Fechar detalhes do imóvel"
+        class="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-navy-900/85 hover:bg-accent-red text-white transition-colors"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Galeria -->
+      <div class="relative bg-navy-900">
+        <img
+          id="modal-main-image"
+          src=""
+          alt=""
+          class="w-full h-64 sm:h-96 object-cover"
+        />
+        <!-- Navegação da Galeria -->
+        <button
+          id="modal-prev-btn"
+          type="button"
+          aria-label="Foto anterior"
+          class="absolute left-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-navy-900/80 hover:bg-navy-900 text-white transition-colors"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button
+          id="modal-next-btn"
+          type="button"
+          aria-label="Próxima foto"
+          class="absolute right-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-navy-900/80 hover:bg-navy-900 text-white transition-colors"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <!-- Selo Demo / Real -->
+        <span id="modal-status-badge" class="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-accent-red text-white text-[11px] font-bold tracking-wider uppercase shadow">
+          EXEMPLO DEMO
+        </span>
+      </div>
+
+      <!-- Miniaturas -->
+      <div id="modal-thumbnails" class="grid grid-cols-3 gap-2 p-3 bg-slate-100 border-b border-slate-200"></div>
+
+      <!-- Informações -->
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span id="modal-purpose" class="px-3 py-1 rounded-full bg-navy-900 text-white text-xs font-semibold"></span>
+          <span id="modal-category" class="px-3 py-1 rounded-full bg-slate-100 text-navy-900 text-xs font-semibold border border-slate-200"></span>
+        </div>
+
+        <h3 id="modal-title" class="font-editorial text-2xl sm:text-3xl font-semibold text-navy-900"></h3>
+        <p id="modal-location" class="mt-2 flex items-center gap-1.5 text-sm text-slate-600"></p>
+        <p id="modal-price" class="mt-4 text-2xl sm:text-3xl font-bold text-navy-900"></p>
+
+        <!-- Especificações -->
+        <div class="mt-6 grid grid-cols-3 gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-center">
+            <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Quartos</p>
+            <p id="modal-bedrooms" class="text-lg font-bold text-navy-900 mt-1"></p>
+          </div>
+          <div class="text-center border-x border-slate-200">
+            <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Banheiros</p>
+            <p id="modal-bathrooms" class="text-lg font-bold text-navy-900 mt-1"></p>
+          </div>
+          <div class="text-center">
+            <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Área</p>
+            <p id="modal-area" class="text-lg font-bold text-navy-900 mt-1"></p>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">Descrição Completa</h4>
+          <p id="modal-description" class="text-slate-600 text-sm sm:text-base leading-relaxed"></p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a
+            id="modal-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-accent-red hover:bg-accent-redHover text-white font-semibold transition-colors shadow"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Tenho interesse
+          </a>
+          <button
+            id="modal-close-secondary"
+            type="button"
+            class="px-6 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-semibold transition-colors"
+          >
+            Voltar ao catálogo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       ÁREA DO CORRETOR (MODAL TELA CHEIA / PAINEL DE GESTÃO)
+       ========================================================= -->
+  <div
+    id="broker-panel-modal"
+    class="fixed inset-0 z-[60] hidden items-center justify-center bg-navy-950/90 backdrop-blur-md p-0 sm:p-4 lg:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="broker-panel-title"
+  >
+    <div class="relative w-full h-full sm:h-auto sm:max-h-[94vh] max-w-6xl bg-slate-50 sm:rounded-2xl shadow-2xl border border-white/10 overflow-hidden flex flex-col">
+      <!-- Barra Superior do Painel -->
+      <div class="bg-navy-900 text-white px-5 sm:px-8 py-4 flex items-center justify-between border-b border-white/10 flex-shrink-0">
+        <div class="flex items-center gap-3">
+          <span class="w-1 h-8 bg-accent-red rounded-full"></span>
+          <div>
+            <h2 id="broker-panel-title" class="font-editorial text-lg sm:text-xl font-semibold tracking-wide">
+              Área do Corretor
+            </h2>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-slate-300">
+              Clebson Carvalho &bull; CRECI BA 22562
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            id="broker-logout-btn"
+            type="button"
+            class="hidden px-3.5 py-2 rounded-lg border border-white/20 text-xs font-semibold text-slate-200 hover:text-white hover:bg-white/10 transition-colors"
+          >
+            Bloquear
+          </button>
+          <button
+            id="broker-close-btn"
+            type="button"
+            aria-label="Fechar Área do Corretor"
+            class="p-2 rounded-lg bg-white/10 hover:bg-accent-red text-white transition-colors"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Conteúdo Rolável -->
+      <div class="flex-1 overflow-y-auto p-5 sm:p-8">
+        <!-- TELA DE BLOQUEIO (PIN) -->
+        <div id="broker-login-view" class="max-w-md mx-auto py-10 sm:py-16">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 text-center">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-navy-900 text-white flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-navy-900">Acesso Restrito</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Digite o PIN do corretor para cadastrar, editar ou remover imóveis do catálogo.
+            </p>
+
+            <form id="broker-pin-form" class="mt-6 space-y-4">
+              <div>
+                <label for="broker-pin-input" class="sr-only">PIN de acesso</label>
+                <input
+                  id="broker-pin-input"
+                  type="password"
+                  inputmode="numeric"
+                  placeholder="Digite o PIN"
+                  class="w-full text-center tracking-[0.35em] text-lg font-bold px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-all"
+                  required
+                />
+              </div>
+              <p id="broker-pin-error" class="hidden text-xs font-semibold text-accent-red"></p>
+              <button
+                type="submit"
+                class="w-full px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-accent-red text-white font-semibold text-sm transition-colors shadow-md"
+              >
+                Entrar no Painel
+              </button>
+            </form>
+
+            <p class="mt-5 text-[11px] text-slate-400">
+              Dica de demonstração: PIN padrão <strong class="text-slate-600">22562</strong> (configurável em <code class="bg-slate-100 px-1 py-0.5 rounded">SITE_CONFIG.adminPin</code>).
+            </p>
+          </div>
+        </div>
+
+        <!-- PAINEL PRINCIPAL (APÓS DESBLOQUEAR) -->
+        <div id="broker-dashboard-view" class="hidden space-y-8">
+          <!-- Feedback inline -->
+          <div id="broker-feedback" class="hidden px-4 py-3 rounded-xl text-sm font-medium border"></div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- COLUNA ESQUERDA: FORMULÁRIO DE CADASTRO / EDIÇÃO -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <div class="flex items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-100">
+                  <div>
+                    <h3 id="broker-form-title" class="font-editorial text-xl font-semibold text-navy-900">
+                      Cadastrar novo imóvel
+                    </h3>
+                    <p class="text-xs text-slate-500 mt-0.5">As alterações aparecem imediatamente no site.</p>
+                  </div>
+                  <button
+                    id="broker-cancel-edit-btn"
+                    type="button"
+                    class="hidden px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
+                  >
+                    Cancelar edição
+                  </button>
+                </div>
+
+                <form id="broker-property-form" class="space-y-4">
+                  <input type="hidden" id="prop-id" value="" />
+
+                  <div>
+                    <label for="prop-title" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Título do imóvel *</label>
+                    <input
+                      id="prop-title"
+                      type="text"
+                      required
+                      placeholder="Ex: Casa Moderna com Piscina"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="prop-location" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Localização *</label>
+                    <input
+                      id="prop-location"
+                      type="text"
+                      required
+                      placeholder="Ex: Caminho das Árvores, Salvador - BA"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-3">
+                    <div>
+                      <label for="prop-purpose" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Finalidade *</label>
+                      <select
+                        id="prop-purpose"
+                        required
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      >
+                        <option value="Comprar">Comprar</option>
+                        <option value="Alugar">Alugar</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="prop-category" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Categoria *</label>
+                      <select
+                        id="prop-category"
+                        required
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      >
+                        <option value="Casas">Casas</option>
+                        <option value="Apartamentos">Apartamentos</option>
+                        <option value="Terrenos">Terrenos</option>
+                        <option value="Imóveis de luxo">Imóveis de luxo</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="prop-price" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Preço *</label>
+                    <input
+                      id="prop-price"
+                      type="text"
+                      required
+                      placeholder="Ex: R$ 850.000 ou R$ 4.500 / mês"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+
+                  <div class="grid grid-cols-3 gap-3">
+                    <div>
+                      <label for="prop-bedrooms" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Quartos</label>
+                      <input
+                        id="prop-bedrooms"
+                        type="number"
+                        min="0"
+                        value="0"
+                        class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      />
+                    </div>
+                    <div>
+                      <label for="prop-bathrooms" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Banheiros</label>
+                      <input
+                        id="prop-bathrooms"
+                        type="number"
+                        min="0"
+                        value="0"
+                        class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      />
+                    </div>
+                    <div>
+                      <label for="prop-area" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Área (m²) *</label>
+                      <input
+                        id="prop-area"
+                        type="text"
+                        required
+                        placeholder="Ex: 140 m²"
+                        class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Status Demonstrativo vs Real -->
+                  <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-2">Identificação do imóvel</span>
+                    <div class="flex flex-col sm:flex-row gap-3 text-sm">
+                      <label class="inline-flex items-center gap-2 cursor-pointer text-slate-700">
+                        <input type="radio" name="prop-demo-status" value="real" checked class="text-navy-900 focus:ring-navy-900" />
+                        <span>Imóvel real disponível</span>
+                      </label>
+                      <label class="inline-flex items-center gap-2 cursor-pointer text-slate-700">
+                        <input type="radio" name="prop-demo-status" value="demo" class="text-accent-red focus:ring-accent-red" />
+                        <span>Imóvel demonstrativo</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="prop-description" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Descrição completa *</label>
+                    <textarea
+                      id="prop-description"
+                      rows="3"
+                      required
+                      placeholder="Descreva diferenciais, acabamento, condomínio e localização..."
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 resize-none"
+                    ></textarea>
+                  </div>
+
+                  <!-- Fotos: Upload ou URL -->
+                  <div class="space-y-3 pt-2 border-t border-slate-100">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-navy-900">Fotos do imóvel</span>
+
+                    <!-- Upload de Arquivo -->
+                    <label class="flex flex-col items-center justify-center w-full p-4 border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 hover:bg-slate-100 hover:border-navy-900 transition-colors cursor-pointer">
+                      <svg class="w-6 h-6 text-navy-800 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                      </svg>
+                      <span class="text-xs font-semibold text-navy-900">Enviar fotos do celular ou computador</span>
+                      <span class="text-[11px] text-slate-500 mt-0.5">JPG, PNG ou WebP (máx. recomendado: 3 fotos)</span>
+                      <input id="prop-image-upload" type="file" accept="image/*" multiple class="hidden" />
+                    </label>
+
+                    <!-- Adicionar por URL -->
+                    <div class="flex gap-2">
+                      <input
+                        id="prop-image-url-input"
+                        type="url"
+                        placeholder="Ou cole a URL de uma imagem (https://...)"
+                        class="flex-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                      />
+                      <button
+                        id="prop-add-url-btn"
+                        type="button"
+                        class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition-colors whitespace-nowrap"
+                      >
+                        Adicionar URL
+                      </button>
+                    </div>
+
+                    <!-- Pré-visualização das Fotos -->
+                    <div id="prop-images-preview" class="grid grid-cols-3 gap-2 empty:hidden"></div>
+                  </div>
+
+                  <button
+                    id="broker-submit-btn"
+                    type="submit"
+                    class="w-full py-3.5 rounded-xl bg-accent-red hover:bg-accent-redHover text-white font-semibold text-sm transition-colors shadow-md"
+                  >
+                    Salvar imóvel no catálogo
+                  </button>
+                </form>
+              </div>
+
+              <!-- Configurações Rápidas (WhatsApp e Instagram) -->
+              <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="font-editorial text-lg font-semibold text-navy-900 pb-3 mb-4 border-b border-slate-100">
+                  Configurações rápidas de contato
+                </h3>
+                <form id="broker-settings-form" class="space-y-3.5">
+                  <div>
+                    <label for="setting-wa-number" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">WhatsApp (somente números com DDI)</label>
+                    <input
+                      id="setting-wa-number"
+                      type="text"
+                      placeholder="Ex: 5571999999999"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+                  <div>
+                    <label for="setting-wa-display" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Telefone exibido no site</label>
+                    <input
+                      id="setting-wa-display"
+                      type="text"
+                      placeholder="Ex: (71) 99999-9999"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+                  <div>
+                    <label for="setting-ig-handle" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">@ do Instagram</label>
+                    <input
+                      id="setting-ig-handle"
+                      type="text"
+                      placeholder="Ex: @clebsoncarvalho.imoveis"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+                  <div>
+                    <label for="setting-ig-url" class="block text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">Link do Instagram</label>
+                    <input
+                      id="setting-ig-url"
+                      type="url"
+                      placeholder="https://instagram.com/..."
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900"
+                    />
+                  </div>
+                  <button
+                    type="submit"
+                    class="w-full py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition-colors"
+                  >
+                    Salvar contatos
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <!-- COLUNA DIREITA: LISTA DE IMÓVEIS CADASTRADOS -->
+            <div class="lg:col-span-7">
+              <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+                  <div>
+                    <h3 class="font-editorial text-xl font-semibold text-navy-900">
+                      Imóveis cadastrados
+                    </h3>
+                    <p class="text-xs text-slate-500 mt-0.5">
+                      <span id="broker-properties-count">0</span> imóveis salvos no catálogo atual
+                    </p>
+                  </div>
+                  <button
+                    id="broker-restore-btn"
+                    type="button"
+                    class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl border border-slate-300 hover:border-navy-900 text-slate-700 hover:text-navy-900 text-xs font-semibold transition-colors"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="1 4 1 10 7 10"></polyline>
+                      <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                    </svg>
+                    Restaurar exemplos
+                  </button>
+                </div>
+
+                <div id="broker-properties-list" class="space-y-4"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT CENTRALIZADO
+       ========================================================= -->
+  <script>
+    /**
+     * =========================================================
+     * 1. CONFIGURAÇÃO CENTRALIZADA DO SITE
+     * Substitua os valores abaixo pelos dados reais de Clebson Carvalho.
+     * =========================================================
+     */
+    const SITE_CONFIG = {
+      // PIN de acesso à Área do Corretor (configurável)
+      adminPin: "22562",
+
+      // Número configurável de exemplo — substitua pelo WhatsApp real com DDI + DDD + número
+      whatsappNumber: "5571000000000",
+      whatsappDisplay: "(XX) XXXXX-XXXX (configurável)",
+
+      // Instagram configurável
+      instagramUrl: "https://instagram.com/seu-instagram",
+      instagramHandle: "@seu.instagram",
+
+      // Troque pela URL ou caminho da foto oficial de Clebson Carvalho
+      brokerPhoto: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85",
+
+      // Mensagem padrão ao clicar nos botões gerais de WhatsApp
+      defaultMessage: "Olá, Clebson Carvalho! Vim pelo seu site e gostaria de um atendimento personalizado sobre imóveis na Bahia."
+    };
+
+    const STORAGE_KEYS = {
+      properties: "clebson_carvalho_properties_v1",
+      settings: "clebson_carvalho_settings_v1"
+    };
+
+    /**
+     * =========================================================
+     * 2. BANCO DE IMÓVEIS DEMONSTRATIVOS (EXEMPLOS)
+     * Todos os imóveis padrão são claramente identificados como EXEMPLO DEMO.
+     * =========================================================
+     */
+    const DEMO_PROPERTIES = [
+      {
+        id: "demo-1",
+        title: "Casa Contemporânea com Piscina em Praia do Forte",
+        location: "Praia do Forte, Mata de São João — BA",
+        price: "R$ 2.850.000",
+        purpose: "Comprar",
+        category: "Imóveis de luxo",
+        tags: ["Comprar", "Casas", "Imóveis de luxo"],
+        bedrooms: 4,
+        bathrooms: 5,
+        area: "360 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de residência de alto padrão em condomínio fechado, com área gourmet integrada, piscina privativa, iluminação natural abundante e acabamento arquitetônico contemporâneo próximo ao litoral.",
+        images: [
+          "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        id: "demo-2",
+        title: "Apartamento Alto Padrão com Varanda Gourmet",
+        location: "Caminho das Árvores, Salvador — BA",
+        price: "R$ 1.290.000",
+        purpose: "Comprar",
+        category: "Apartamentos",
+        tags: ["Comprar", "Apartamentos"],
+        bedrooms: 3,
+        bathrooms: 3,
+        area: "138 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de apartamento amplo com planta inteligente, varanda gourmet, duas vagas de garagem e infraestrutura completa de lazer em uma das regiões mais valorizadas de Salvador.",
+        images: [
+          "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        id: "demo-3",
+        title: "Casa de Condomínio para Locação",
+        location: "Vilas do Atlântico, Lauro de Freitas — BA",
+        price: "R$ 7.500 / mês",
+        purpose: "Alugar",
+        category: "Casas",
+        tags: ["Alugar", "Casas"],
+        bedrooms: 3,
+        bathrooms: 4,
+        area: "220 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de casa confortável e arejada para locação em condomínio arborizado, com sala ampla, suíte master, quintal e fácil acesso às principais vias da região.",
+        images: [
+          "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        id: "demo-4",
+        title: "Apartamento Moderno Mobiliado",
+        location: "Barra, Salvador — BA",
+        price: "R$ 4.800 / mês",
+        purpose: "Alugar",
+        category: "Apartamentos",
+        tags: ["Alugar", "Apartamentos"],
+        bedrooms: 2,
+        bathrooms: 2,
+        area: "82 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de apartamento mobiliado pronto para morar, com cozinha planejada, sala integrada, excelente ventilação e localização privilegiada próxima a serviços e praia.",
+        images: [
+          "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        id: "demo-5",
+        title: "Terreno Plano em Condomínio Fechado",
+        location: "Camaçari — BA",
+        price: "R$ 420.000",
+        purpose: "Comprar",
+        category: "Terrenos",
+        tags: ["Comprar", "Terrenos"],
+        bedrooms: 0,
+        bathrooms: 0,
+        area: "450 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de lote plano e bem posicionado dentro de condomínio com portaria 24 horas, áreas verdes preservadas e excelente potencial construtivo para projeto residencial.",
+        images: [
+          "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        id: "demo-6",
+        title: "Residência Exclusiva com Vista Panorâmica",
+        location: "Vitória da Conquista — BA",
+        price: "R$ 1.980.000",
+        purpose: "Comprar",
+        category: "Imóveis de luxo",
+        tags: ["Comprar", "Casas", "Imóveis de luxo"],
+        bedrooms: 4,
+        bathrooms: 4,
+        area: "310 m²",
+        isDemo: true,
+        description: "Exemplo demonstrativo de casa sofisticada com fachada imponente, pé-direito duplo, espaço gourmet completo e integração harmoniosa entre área social e jardim privativo.",
+        images: [
+          "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1000&q=80",
+          "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1000&q=80"
+        ]
+      }
+    ];
+
+    /**
+     * Estado dinâmico com persistência em localStorage
+     */
+    let activeSettings = loadSettings();
+    let properties = loadProperties();
+
+    function loadSettings() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.settings));
+        if (saved && typeof saved === "object") {
+          return { ...SITE_CONFIG, ...saved };
+        }
+      } catch (e) {
+        console.warn("Não foi possível ler configurações salvas:", e);
+      }
+      return { ...SITE_CONFIG };
+    }
+
+    function saveSettings(newSettings) {
+      activeSettings = { ...activeSettings, ...newSettings };
+      try {
+        localStorage.setItem(STORAGE_KEYS.settings, JSON.stringify({
+          whatsappNumber: activeSettings.whatsappNumber,
+          whatsappDisplay: activeSettings.whatsappDisplay,
+          instagramUrl: activeSettings.instagramUrl,
+          instagramHandle: activeSettings.instagramHandle
+        }));
+      } catch (e) {
+        console.warn("Erro ao salvar configurações:", e);
+      }
+      applySiteConfig();
+    }
+
+    function loadProperties() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.properties));
+        if (Array.isArray(saved)) {
+          return saved;
+        }
+      } catch (e) {
+        console.warn("Não foi possível ler imóveis salvos:", e);
+      }
+      return DEMO_PROPERTIES.map((item) => ({ ...item, images: [...item.images], tags: [...item.tags] }));
+    }
+
+    function saveProperties() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.properties, JSON.stringify(properties));
+        return true;
+      } catch (e) {
+        console.error("Erro ao salvar imóveis no navegador:", e);
+        showBrokerFeedback("Não foi possível salvar: o tamanho total das imagens ultrapassou o limite do navegador. Use URLs ou fotos menores.", "error");
+        return false;
+      }
+    }
+
+    /**
+     * =========================================================
+     * 3. FUNÇÕES UTILITÁRIAS
+     * =========================================================
+     */
+    function buildWhatsAppUrl(message) {
+      const cleanNumber = String(activeSettings.whatsappNumber || SITE_CONFIG.whatsappNumber).replace(/\D/g, "");
+      const encoded = encodeURIComponent(message || activeSettings.defaultMessage);
+      return `https://wa.me/${cleanNumber}?text=${encoded}`;
+    }
+
+    function applySiteConfig() {
+      document.querySelectorAll("[data-whatsapp-link]").forEach((el) => {
+        el.setAttribute("href", buildWhatsAppUrl(activeSettings.defaultMessage));
+      });
+
+      document.querySelectorAll("[data-instagram-link]").forEach((el) => {
+        el.setAttribute("href", activeSettings.instagramUrl || SITE_CONFIG.instagramUrl);
+      });
+
+      const waDisplay = document.getElementById("whatsapp-display-text");
+      if (waDisplay) waDisplay.textContent = activeSettings.whatsappDisplay || SITE_CONFIG.whatsappDisplay;
+
+      const igHandle = document.getElementById("instagram-handle-text");
+      if (igHandle) igHandle.textContent = activeSettings.instagramHandle || SITE_CONFIG.instagramHandle;
+
+      const footerIg = document.getElementById("footer-instagram-handle");
+      if (footerIg) footerIg.textContent = activeSettings.instagramHandle || SITE_CONFIG.instagramHandle;
+
+      document.querySelectorAll("[data-broker-photo]").forEach((img) => {
+        img.setAttribute("src", activeSettings.brokerPhoto || SITE_CONFIG.brokerPhoto);
+      });
+    }
+
+    /**
+     * =========================================================
+     * 4. RENDERIZAÇÃO E FILTRO DO CATÁLOGO DE IMÓVEIS
+     * =========================================================
+     */
+    let activeFilter = "Todos";
+    const propertiesGrid = document.getElementById("properties-grid");
+
+    function renderProperties() {
+      if (!propertiesGrid) return;
+
+      const filtered = activeFilter === "Todos"
+        ? properties
+        : properties.filter((item) => Array.isArray(item.tags) && item.tags.includes(activeFilter));
+
+      if (filtered.length === 0) {
+        propertiesGrid.innerHTML = `
+          <div class="col-span-full text-center py-12 text-slate-500">
+            Nenhum imóvel encontrado para este filtro.
+          </div>
+        `;
+        return;
+      }
+
+      propertiesGrid.innerHTML = filtered.map((property) => {
+        const isDemo = property.isDemo !== false;
+        const badgeLabel = isDemo ? "EXEMPLO DEMO" : "DISPONÍVEL";
+        const badgeColor = isDemo ? "bg-accent-red" : "bg-emerald-700";
+        const coverImage = (property.images && property.images[0])
+          ? property.images[0]
+          : "https://placehold.co/800x600/112240/FFFFFF?text=Sem+Foto";
+
+        const interestMessage = `Olá, Clebson Carvalho! Tenho interesse no imóvel "${property.title}" (${property.location}) anunciado por ${property.price}. Gostaria de saber mais detalhes.`;
+        const waUrl = buildWhatsAppUrl(interestMessage);
+
+        return `
+          <article class="property-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+            <!-- Imagem -->
+            <div class="relative h-60 overflow-hidden bg-slate-200">
+              <img
+                src="${coverImage}"
+                alt="${property.title}"
+                class="property-img w-full h-full object-cover transition-transform duration-500"
+                onerror="this.src='https://placehold.co/800x600/112240/FFFFFF?text=Imovel'"
+              />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md ${badgeColor} text-white text-[10px] font-bold tracking-wider uppercase shadow">
+                  ${badgeLabel}
+                </span>
+                <span class="px-2.5 py-1 rounded-md bg-navy-900/90 text-white text-[10px] font-bold tracking-wider uppercase shadow">
+                  ${property.purpose}
+                </span>
+              </div>
+              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-navy-900 text-[11px] font-semibold shadow-sm">
+                ${property.category}
+              </span>
+            </div>
+
+            <!-- Conteúdo -->
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="font-editorial text-xl font-semibold text-navy-900 leading-snug">
+                ${property.title}
+              </h3>
+
+              <p class="mt-2 flex items-center gap-1.5 text-sm text-slate-500">
+                <svg class="w-4 h-4 text-accent-red flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                ${property.location}
+              </p>
+
+              <p class="mt-4 text-2xl font-bold text-navy-900">${property.price}</p>
+
+              <!-- Especificações -->
+              <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-3 gap-2 text-xs text-slate-600 font-medium">
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-navy-800" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M2 4v16"></path>
+                    <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                    <path d="M2 17h20"></path>
+                    <path d="M6 8v9"></path>
+                  </svg>
+                  <span>${property.bedrooms > 0 ? property.bedrooms + " qts" : "—"}</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-navy-800" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 12h16a1 1 0 0 1 1 1v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-3a1 1 0 0 1 1-1z"></path>
+                    <path d="M6 12V5a2 2 0 0 1 2-2h3v2.25"></path>
+                  </svg>
+                  <span>${property.bathrooms > 0 ? property.bathrooms + " banh" : "—"}</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-navy-800" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <path d="M3 9h18"></path>
+                    <path d="M9 21V9"></path>
+                  </svg>
+                  <span>${property.area}</span>
+                </div>
+              </div>
+
+              <!-- Ações -->
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <button
+                  type="button"
+                  data-open-modal="${property.id}"
+                  class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 text-sm font-semibold transition-colors"
+                >
+                  Ver detalhes
+                </button>
+                <a
+                  href="${waUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-accent-red text-white text-sm font-semibold transition-colors"
+                >
+                  Tenho interesse
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      propertiesGrid.querySelectorAll("[data-open-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          openPropertyModal(btn.getAttribute("data-open-modal"));
+        });
+      });
+    }
+
+    function initFilters() {
+      const buttons = document.querySelectorAll(".filter-btn");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.getAttribute("data-filter");
+
+          buttons.forEach((b) => {
+            b.classList.remove("bg-navy-900", "text-white", "shadow-sm");
+            b.classList.add("bg-white", "text-slate-700", "border", "border-slate-200");
+          });
+
+          btn.classList.remove("bg-white", "text-slate-700", "border", "border-slate-200");
+          btn.classList.add("bg-navy-900", "text-white", "shadow-sm");
+
+          renderProperties();
+        });
+      });
+    }
+
+    /**
+     * =========================================================
+     * 5. MODAL DE DETALHES COM GALERIA INTERATIVA
+     * =========================================================
+     */
+    const modal = document.getElementById("property-modal");
+    const modalMainImage = document.getElementById("modal-main-image");
+    const modalThumbnails = document.getElementById("modal-thumbnails");
+    let currentModalProperty = null;
+    let currentImageIndex = 0;
+
+    function updateModalGallery() {
+      if (!currentModalProperty) return;
+      const imgs = currentModalProperty.images && currentModalProperty.images.length > 0
+        ? currentModalProperty.images
+        : ["https://placehold.co/800x600/112240/FFFFFF?text=Sem+Foto"];
+
+      modalMainImage.src = imgs[currentImageIndex] || imgs[0];
+      modalMainImage.alt = `${currentModalProperty.title} - Foto ${currentImageIndex + 1}`;
+
+      modalThumbnails.innerHTML = imgs.map((imgUrl, idx) => `
+        <button
+          type="button"
+          data-thumb-index="${idx}"
+          class="overflow-hidden rounded-lg border-2 transition-all ${idx === currentImageIndex ? "border-accent-red" : "border-transparent opacity-70 hover:opacity-100"}"
+        >
+          <img src="${imgUrl}" alt="Miniatura ${idx + 1}" class="w-full h-16 sm:h-20 object-cover" />
+        </button>
+      `).join("");
+
+      modalThumbnails.querySelectorAll("[data-thumb-index]").forEach((thumbBtn) => {
+        thumbBtn.addEventListener("click", () => {
+          currentImageIndex = Number(thumbBtn.getAttribute("data-thumb-index"));
+          updateModalGallery();
+        });
+      });
+    }
+
+    function openPropertyModal(propertyId) {
+      const property = properties.find((item) => item.id === propertyId);
+      if (!property || !modal) return;
+
+      currentModalProperty = property;
+      currentImageIndex = 0;
+
+      const isDemo = property.isDemo !== false;
+      const statusBadge = document.getElementById("modal-status-badge");
+      if (statusBadge) {
+        statusBadge.textContent = isDemo ? "EXEMPLO DEMO" : "DISPONÍVEL";
+        statusBadge.className = `absolute bottom-4 left-4 px-3 py-1 rounded-full text-white text-[11px] font-bold tracking-wider uppercase shadow ${isDemo ? "bg-accent-red" : "bg-emerald-700"}`;
+      }
+
+      document.getElementById("modal-purpose").textContent = property.purpose;
+      document.getElementById("modal-category").textContent = property.category;
+      document.getElementById("modal-title").textContent = property.title;
+      document.getElementById("modal-location").textContent = property.location;
+      document.getElementById("modal-price").textContent = property.price;
+      document.getElementById("modal-bedrooms").textContent = property.bedrooms > 0 ? property.bedrooms : "—";
+      document.getElementById("modal-bathrooms").textContent = property.bathrooms > 0 ? property.bathrooms : "—";
+      document.getElementById("modal-area").textContent = property.area;
+      document.getElementById("modal-description").textContent = property.description;
+
+      const interestMsg = `Olá, Clebson Carvalho! Tenho interesse no imóvel "${property.title}" (${property.location}) anunciado por ${property.price}.`;
+      document.getElementById("modal-whatsapp-btn").href = buildWhatsAppUrl(interestMsg);
+
+      updateModalGallery();
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.classList.add("overflow-hidden");
+    }
+
+    function closePropertyModal() {
+      if (!modal) return;
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    function initModalEvents() {
+      document.getElementById("modal-close-btn")?.addEventListener("click", closePropertyModal);
+      document.getElementById("modal-close-secondary")?.addEventListener("click", closePropertyModal);
+
+      document.getElementById("modal-prev-btn")?.addEventListener("click", () => {
+        if (!currentModalProperty || !currentModalProperty.images.length) return;
+        currentImageIndex = (currentImageIndex - 1 + currentModalProperty.images.length) % currentModalProperty.images.length;
+        updateModalGallery();
+      });
+
+      document.getElementById("modal-next-btn")?.addEventListener("click", () => {
+        if (!currentModalProperty || !currentModalProperty.images.length) return;
+        currentImageIndex = (currentImageIndex + 1) % currentModalProperty.images.length;
+        updateModalGallery();
+      });
+
+      modal?.addEventListener("click", (e) => {
+        if (e.target === modal) closePropertyModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (!modal.classList.contains("hidden")) closePropertyModal();
+          const brokerModal = document.getElementById("broker-panel-modal");
+          if (brokerModal && !brokerModal.classList.contains("hidden")) closeBrokerPanel();
+        }
+      });
+    }
+
+    /**
+     * =========================================================
+     * 6. ÁREA DO CORRETOR (CADASTRO, EDIÇÃO, EXCLUSÃO E CONFIG)
+     * =========================================================
+     */
+    const brokerModal = document.getElementById("broker-panel-modal");
+    const brokerLoginView = document.getElementById("broker-login-view");
+    const brokerDashboardView = document.getElementById("broker-dashboard-view");
+    const brokerLogoutBtn = document.getElementById("broker-logout-btn");
+    const brokerFeedback = document.getElementById("broker-feedback");
+    let isBrokerUnlocked = false;
+    let draftImages = [];
+
+    function showBrokerFeedback(message, type = "success") {
+      if (!brokerFeedback) return;
+      brokerFeedback.textContent = message;
+      brokerFeedback.className = type === "error"
+        ? "px-4 py-3 rounded-xl text-sm font-medium border bg-red-50 border-red-200 text-red-800"
+        : "px-4 py-3 rounded-xl text-sm font-medium border bg-emerald-50 border-emerald-200 text-emerald-800";
+      brokerFeedback.classList.remove("hidden");
+      setTimeout(() => brokerFeedback.classList.add("hidden"), 4500);
+    }
+
+    function openBrokerPanel() {
+      if (!brokerModal) return;
+      brokerModal.classList.remove("hidden");
+      brokerModal.classList.add("flex");
+      document.body.classList.add("overflow-hidden");
+
+      if (isBrokerUnlocked) {
+        showBrokerDashboard();
+      } else {
+        brokerLoginView.classList.remove("hidden");
+        brokerDashboardView.classList.add("hidden");
+        brokerLogoutBtn.classList.add("hidden");
+      }
+    }
+
+    function closeBrokerPanel() {
+      if (!brokerModal) return;
+      brokerModal.classList.add("hidden");
+      brokerModal.classList.remove("flex");
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    function showBrokerDashboard() {
+      brokerLoginView.classList.add("hidden");
+      brokerDashboardView.classList.remove("hidden");
+      brokerLogoutBtn.classList.remove("hidden");
+      populateSettingsForm();
+      renderBrokerPropertiesList();
+    }
+
+    function renderDraftImagesPreview() {
+      const container = document.getElementById("prop-images-preview");
+      if (!container) return;
+
+      container.innerHTML = draftImages.map((src, idx) => `
+        <div class="relative group rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
+          <img src="${src}" alt="Prévia ${idx + 1}" class="w-full h-20 object-cover" />
+          <button
+            type="button"
+            data-remove-draft-img="${idx}"
+            aria-label="Remover imagem"
+            class="absolute top-1 right-1 p-1 rounded-full bg-navy-900/85 hover:bg-accent-red text-white transition-colors"
+          >
+            <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      `).join("");
+
+      container.querySelectorAll("[data-remove-draft-img]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-remove-draft-img"));
+          draftImages.splice(idx, 1);
+          renderDraftImagesPreview();
+        });
+      });
+    }
+
+    function resetPropertyForm() {
+      document.getElementById("broker-property-form")?.reset();
+      document.getElementById("prop-id").value = "";
+      document.getElementById("broker-form-title").textContent = "Cadastrar novo imóvel";
+      document.getElementById("broker-submit-btn").textContent = "Salvar imóvel no catálogo";
+      document.getElementById("broker-cancel-edit-btn").classList.add("hidden");
+      draftImages = [];
+      renderDraftImagesPreview();
+    }
+
+    function startEditProperty(propertyId) {
+      const prop = properties.find((p) => p.id === propertyId);
+      if (!prop) return;
+
+      document.getElementById("prop-id").value = prop.id;
+      document.getElementById("prop-title").value = prop.title;
+      document.getElementById("prop-location").value = prop.location;
+      document.getElementById("prop-purpose").value = prop.purpose;
+      document.getElementById("prop-category").value = prop.category;
+      document.getElementById("prop-price").value = prop.price;
+      document.getElementById("prop-bedrooms").value = prop.bedrooms || 0;
+      document.getElementById("prop-bathrooms").value = prop.bathrooms || 0;
+      document.getElementById("prop-area").value = prop.area;
+      document.getElementById("prop-description").value = prop.description;
+
+      const statusValue = prop.isDemo !== false ? "demo" : "real";
+      const radio = document.querySelector(`input[name="prop-demo-status"][value="${statusValue}"]`);
+      if (radio) radio.checked = true;
+
+      draftImages = Array.isArray(prop.images) ? [...prop.images] : [];
+      renderDraftImagesPreview();
+
+      document.getElementById("broker-form-title").textContent = "Editar imóvel";
+      document.getElementById("broker-submit-btn").textContent = "Atualizar imóvel";
+      document.getElementById("broker-cancel-edit-btn").classList.remove("hidden");
+      document.getElementById("broker-property-form").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderBrokerPropertiesList() {
+      const listEl = document.getElementById("broker-properties-list");
+      const countEl = document.getElementById("broker-properties-count");
+      if (!listEl || !countEl) return;
+
+      countEl.textContent = properties.length;
+
+      if (properties.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-10 text-sm text-slate-500 border border-dashed border-slate-300 rounded-xl">
+            Nenhum imóvel cadastrado. Use o formulário ao lado ou restaure os exemplos.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = properties.map((prop) => {
+        const thumb = (prop.images && prop.images[0])
+          ? prop.images[0]
+          : "https://placehold.co/300x200/112240/FFFFFF?text=Sem+Foto";
+        const isDemo = prop.isDemo !== false;
+
+        return `
+          <div class="flex flex-col sm:flex-row gap-4 p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-navy-900/30 transition-colors">
+            <img
+              src="${thumb}"
+              alt="${prop.title}"
+              class="w-full sm:w-28 h-32 sm:h-24 object-cover rounded-lg flex-shrink-0 bg-slate-200"
+              onerror="this.src='https://placehold.co/300x200/112240/FFFFFF?text=Imovel'"
+            />
+            <div class="flex-1 min-w-0 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                  <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-white ${isDemo ? "bg-accent-red" : "bg-emerald-700"}">
+                    ${isDemo ? "Demo" : "Real"}
+                  </span>
+                  <span class="px-2 py-0.5 rounded bg-navy-900 text-white text-[10px] font-bold uppercase tracking-wider">
+                    ${prop.purpose}
+                  </span>
+                  <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700 text-[10px] font-semibold">
+                    ${prop.category}
+                  </span>
+                </div>
+                <h4 class="font-semibold text-navy-900 text-sm sm:text-base truncate">${prop.title}</h4>
+                <p class="text-xs text-slate-500 truncate">${prop.location}</p>
+              </div>
+              <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+                <span class="font-bold text-navy-900 text-sm">${prop.price}</span>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    data-edit-prop="${prop.id}"
+                    class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 hover:border-navy-900 text-navy-900 text-xs font-semibold transition-colors"
+                  >
+                    Editar
+                  </button>
+                  <button
+                    type="button"
+                    data-delete-prop="${prop.id}"
+                    class="px-3 py-1.5 rounded-lg bg-red-50 border border-red-200 hover:bg-accent-red hover:text-white text-accent-red text-xs font-semibold transition-colors"
+                  >
+                    Excluir
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      listEl.querySelectorAll("[data-edit-prop]").forEach((btn) => {
+        btn.addEventListener("click", () => startEditProperty(btn.getAttribute("data-edit-prop")));
+      });
+
+      listEl.querySelectorAll("[data-delete-prop]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-delete-prop");
+          properties = properties.filter((p) => p.id !== id);
+          saveProperties();
+          renderBrokerPropertiesList();
+          renderProperties();
+          showBrokerFeedback("Imóvel removido do catálogo com sucesso.");
+        });
+      });
+    }
+
+    function populateSettingsForm() {
+      document.getElementById("setting-wa-number").value = activeSettings.whatsappNumber || "";
+      document.getElementById("setting-wa-display").value = activeSettings.whatsappDisplay || "";
+      document.getElementById("setting-ig-handle").value = activeSettings.instagramHandle || "";
+      document.getElementById("setting-ig-url").value = activeSettings.instagramUrl || "";
+    }
+
+    function initBrokerPanel() {
+      document.querySelectorAll("[data-open-broker-panel]").forEach((btn) => {
+        btn.addEventListener("click", openBrokerPanel);
+      });
+
+      document.getElementById("broker-close-btn")?.addEventListener("click", closeBrokerPanel);
+      brokerModal?.addEventListener("click", (e) => {
+        if (e.target === brokerModal) closeBrokerPanel();
+      });
+
+      // Login por PIN
+      document.getElementById("broker-pin-form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const input = document.getElementById("broker-pin-input");
+        const errorEl = document.getElementById("broker-pin-error");
+        if (input.value.trim() === String(SITE_CONFIG.adminPin)) {
+          isBrokerUnlocked = true;
+          errorEl.classList.add("hidden");
+          input.value = "";
+          showBrokerDashboard();
+        } else {
+          errorEl.textContent = "PIN incorreto. Tente novamente.";
+          errorEl.classList.remove("hidden");
+        }
+      });
+
+      // Bloquear novamente
+      brokerLogoutBtn?.addEventListener("click", () => {
+        isBrokerUnlocked = false;
+        brokerLoginView.classList.remove("hidden");
+        brokerDashboardView.classList.add("hidden");
+        brokerLogoutBtn.classList.add("hidden");
+      });
+
+      // Upload de imagens (FileReader / Base64)
+      document.getElementById("prop-image-upload")?.addEventListener("change", (e) => {
+        const files = Array.from(e.target.files || []);
+        files.forEach((file) => {
+          if (!file.type.startsWith("image/")) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            if (typeof ev.target.result === "string") {
+              draftImages.push(ev.target.result);
+              renderDraftImagesPreview();
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+        e.target.value = "";
+      });
+
+      // Adicionar URL de imagem
+      document.getElementById("prop-add-url-btn")?.addEventListener("click", () => {
+        const urlInput = document.getElementById("prop-image-url-input");
+        const url = urlInput.value.trim();
+        if (!url) return;
+        draftImages.push(url);
+        urlInput.value = "";
+        renderDraftImagesPreview();
+      });
+
+      // Cancelar edição
+      document.getElementById("broker-cancel-edit-btn")?.addEventListener("click", resetPropertyForm);
+
+      // Salvar imóvel (novo ou editado)
+      document.getElementById("broker-property-form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const existingId = document.getElementById("prop-id").value;
+        const purpose = document.getElementById("prop-purpose").value;
+        const category = document.getElementById("prop-category").value;
+        const isDemo = document.querySelector('input[name="prop-demo-status"]:checked')?.value === "demo";
+
+        const propertyData = {
+          id: existingId || `prop-${Date.now()}`,
+          title: document.getElementById("prop-title").value.trim(),
+          location: document.getElementById("prop-location").value.trim(),
+          purpose,
+          category,
+          tags: Array.from(new Set([purpose, category])),
+          price: document.getElementById("prop-price").value.trim(),
+          bedrooms: Number(document.getElementById("prop-bedrooms").value) || 0,
+          bathrooms: Number(document.getElementById("prop-bathrooms").value) || 0,
+          area: document.getElementById("prop-area").value.trim(),
+          isDemo,
+          description: document.getElementById("prop-description").value.trim(),
+          images: draftImages.length > 0
+            ? [...draftImages]
+            : ["https://placehold.co/800x600/112240/FFFFFF?text=Sem+Foto"]
+        };
+
+        if (existingId) {
+          const index = properties.findIndex((p) => p.id === existingId);
+          if (index !== -1) properties[index] = propertyData;
+        } else {
+          properties.unshift(propertyData);
+        }
+
+        if (saveProperties()) {
+          renderProperties();
+          renderBrokerPropertiesList();
+          resetPropertyForm();
+          showBrokerFeedback(existingId ? "Imóvel atualizado com sucesso!" : "Novo imóvel cadastrado no catálogo!");
+        }
+      });
+
+      // Restaurar imóveis de exemplo
+      document.getElementById("broker-restore-btn")?.addEventListener("click", () => {
+        properties = DEMO_PROPERTIES.map((item) => ({ ...item, images: [...item.images], tags: [...item.tags] }));
+        saveProperties();
+        renderProperties();
+        renderBrokerPropertiesList();
+        resetPropertyForm();
+        showBrokerFeedback("Os 6 imóveis demonstrativos foram restaurados com sucesso.");
+      });
+
+      // Salvar configurações rápidas de contato
+      document.getElementById("broker-settings-form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        saveSettings({
+          whatsappNumber: document.getElementById("setting-wa-number").value.trim() || SITE_CONFIG.whatsappNumber,
+          whatsappDisplay: document.getElementById("setting-wa-display").value.trim() || SITE_CONFIG.whatsappDisplay,
+          instagramHandle: document.getElementById("setting-ig-handle").value.trim() || SITE_CONFIG.instagramHandle,
+          instagramUrl: document.getElementById("setting-ig-url").value.trim() || SITE_CONFIG.instagramUrl
+        });
+        renderProperties();
+        showBrokerFeedback("Configurações de WhatsApp e Instagram atualizadas em todo o site!");
+      });
+    }
+
+    /**
+     * =========================================================
+     * 7. FORMULÁRIO DE CONTATO -> WHATSAPP
+     * =========================================================
+     */
+    function initContactForm() {
+      const form = document.getElementById("contact-form");
+      const feedback = document.getElementById("form-feedback");
+      if (!form || !feedback) return;
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("contact-name").value.trim();
+        const phone = document.getElementById("contact-phone").value.trim();
+        const type = document.getElementById("contact-type").value.trim();
+        const message = document.getElementById("contact-message").value.trim();
+
+        if (!name || !phone || !type || !message) {
+          feedback.textContent = "Por favor, preencha todos os campos obrigatórios antes de enviar.";
+          feedback.className = "mb-5 px-4 py-3 rounded-xl text-sm font-medium border bg-red-50 border-red-200 text-red-800";
+          return;
+        }
+
+        const formattedText = [
+          "Olá, Clebson Carvalho! Vim pelo seu site.",
+          "",
+          `*Nome:* ${name}`,
+          `*Telefone/WhatsApp:* ${phone}`,
+          `*Tipo de imóvel desejado:* ${type}`,
+          `*Mensagem:* ${message}`
+        ].join("\n");
+
+        feedback.textContent = "Abrindo o WhatsApp com sua mensagem preenchida...";
+        feedback.className = "mb-5 px-4 py-3 rounded-xl text-sm font-medium border bg-emerald-50 border-emerald-200 text-emerald-800";
+
+        window.open(buildWhatsAppUrl(formattedText), "_blank", "noopener,noreferrer");
+        form.reset();
+      });
+    }
+
+    /**
+     * =========================================================
+     * 7. MENU MOBILE & ANIMAÇÕES REVEAL
+     * =========================================================
+     */
+    function initMobileMenu() {
+      const btn = document.getElementById("mobile-menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      const iconOpen = document.getElementById("menu-icon-open");
+      const iconClose = document.getElementById("menu-icon-close");
+
+      if (!btn || !menu) return;
+
+      const toggle = (forceClose = false) => {
+        const isClosed = forceClose ? true : !menu.classList.contains("hidden");
+        menu.classList.toggle("hidden", isClosed);
+        iconOpen.classList.toggle("hidden", !isClosed);
+        iconClose.classList.toggle("hidden", isClosed);
+        btn.setAttribute("aria-expanded", String(!isClosed));
+      };
+
+      btn.addEventListener("click", () => toggle(false));
+      document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+        link.addEventListener("click", () => toggle(true));
+      });
+    }
+
+    function initScrollReveal() {
+      const elements = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) {
+        elements.forEach((el) => el.classList.add("is-visible"));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      elements.forEach((el) => observer.observe(el));
+    }
+
+    /**
+     * =========================================================
+     * INICIALIZAÇÃO
+     * =========================================================
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      applySiteConfig();
+      renderProperties();
+      initFilters();
+      initModalEvents();
+      initBrokerPanel();
+      initContactForm();
+      initMobileMenu();
+      initScrollReveal();
+    });
+  </script>
+</body>
+</html>
